@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 * Renamed repository to `invoice-express-api`
+* Python release candidate removed from the continuous integration pipeline
 
 ### Fixed
 
