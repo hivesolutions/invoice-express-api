@@ -8,8 +8,16 @@ jobs:
         python-version: [2.7, 3.5, 3.6, 3.7, 3.8]
     runs-on: ubuntu-latest
     container: python:${{ matrix.python-version }}
+
     steps:
-      - uses: actions/checkout@v7
-      - run: python --version
-      - run: pip install -r requirements.txt
-      - run: python setup.py test
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Show Python version
+        run: python --version
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run setup.py tests
+        run: python setup.py test
